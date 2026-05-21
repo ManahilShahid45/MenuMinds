@@ -112,7 +112,15 @@ menuminds/
 └── package.json                  # Root scripts
 ```
 
-## 👑 Ownership
-**Founded and Developed by:**
-- Mahnoor Asghar
-- Manahil Shahid
+## 🤝 Contributing
+
+Pull requests are welcome. For major changes, please open an issue first to discuss scope.
+
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature/your-feature`
+3. Commit your changes: `git commit -m 'Add your feature'`
+4. Push and open a Pull Request
+
+## 📄 License
+
+MIT License — see [LICENSE](LICENSE) for details.
